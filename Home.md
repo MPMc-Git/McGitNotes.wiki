@@ -1,11 +1,11 @@
 # Welcome to the McGitNotes wiki!
-[Excel](/random-code/excel-lent.md) :: Probably some Google Sheets, too. Not sure it'll work in Calc or Numbers<br />
-[GitHub](/random-code/github.md) :: Oddly, this is where you are<br />
-[Jira](/random-code/jira.md) :: Y'know, cuz it's flexible. Er... agile<br />
-[Regex](/random-code/regex.md) :: Nothing regular about these expressions<br />
-[SFDC Formulae](/random-code/sfdc-formula.md) :: Formula fields are fun, but can have limitations<br />
-[SFDC REST/Tooling API](/random-code/sfdc-rest-tool.md) :: <br />
-[SFDC SOQL](/random-code/sfdc-soql.md) :: Not all the Reports work<br />
-[Smartsheet](/random-code/smartsheet.md) :: <br />
-[SQL](/random-code/sql-ish.md) :: I have to hide the most complex scripts... NDAs?<br />
-[URLs](/random-code/earls.md) :: My name is...
+[Excel](/MPMc-Git/McGitNotes/tree/main/random-code/excel-lent.md) :: Probably some Google Sheets, too. Not sure it'll work in Calc or Numbers<br />
+[GitHub](/MPMc-Git/McGitNotes/tree/main/random-code/github.md) :: Oddly, this is where you are<br />
+[Jira](/MPMc-Git/McGitNotes/tree/main/random-code/jira.md) :: Y'know, cuz it's flexible. Er... agile<br />
+[Regex](/MPMc-Git/McGitNotes/tree/main/random-code/regex.md) :: Nothing regular about these expressions<br />
+[SFDC Formulae](/MPMc-Git/McGitNotes/tree/main/random-code/sfdc-formulae.md) :: Formula fields are fun, but can have limitations<br />
+[SFDC REST/Tooling API](/MPMc-Git/McGitNotes/tree/main/random-code/sfdc-rest-tool.md) :: ...but, why?<br />
+[SFDC SOQL](/MPMc-Git/McGitNotes/tree/main/random-code/sfdc-soql.md) :: Not all the Reports work<br />
+[Smartsheet](/MPMc-Git/McGitNotes/tree/main/random-code/smartsheet.md) :: <br />
+[SQL](/MPMc-Git/McGitNotes/tree/main/random-code/sql-ish.md) :: I have to hide the most complex scripts... NDAs?<br />
+[URLs](/MPMc-Git/McGitNotes/tree/main/random-code/earls.md) :: My name is...
