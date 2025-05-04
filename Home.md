@@ -1,4 +1,5 @@
 # Welcome to the McGitNotes wiki!
+###### You'll wanna right-click and open in new tab
 [Excel](/MPMc-Git/McGitNotes/tree/main/random-code/excel-lent.md) :: Probably some Google Sheets, too. Not sure it'll work in Calc or Numbers<br />
 [GitHub](/MPMc-Git/McGitNotes/tree/main/random-code/github.md) :: Oddly, this is where you are<br />
 [Jira](/MPMc-Git/McGitNotes/tree/main/random-code/jira.md) :: Y'know, cuz it's flexible. Er... agile<br />
