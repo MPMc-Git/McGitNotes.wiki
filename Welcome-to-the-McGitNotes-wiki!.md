@@ -1,7 +1,7 @@
 ###### You'll wanna right-click and open in new tab
 [Excel](/MPMc-Git/McGitNotes/tree/main/random-code/excel-lent.md) :: Probably some Google Sheets, too. Not sure it'll work in Calc or Numbers<br />
 [GitHub](/MPMc-Git/McGitNotes/tree/main/random-code/github.md) :: Oddly, this is where you are<br />
-[Jira](/MPMc-Git/McGitNotes/tree/main/random-code/jira.md) :: Y'know, cuz it's flexible. Er... agile<br />
+[Jira](/MPMc-Git/McGitNotes/tree/main/random-code/jira.md) :: Y'know, cuz it's flexible. Er... agile. Waterfall?<br />
 [Regex](/MPMc-Git/McGitNotes/tree/main/random-code/regex.md) :: Nothing regular about these expressions<br />
 [SFDC Formulae](/MPMc-Git/McGitNotes/tree/main/random-code/sfdc-formulae.md) :: Formula fields are fun, but can have limitations<br />
 [SFDC REST/Tooling API](/MPMc-Git/McGitNotes/tree/main/random-code/sfdc-rest-tool.md) :: ...but, why?<br />
