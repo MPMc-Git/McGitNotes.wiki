@@ -6,6 +6,7 @@
 [SFDC Formulae](/MPMc-Git/McGitNotes/tree/main/random-code/sfdc-formulae.md) :: Formula fields are fun, but can have limitations<br />
 [SFDC REST/Tooling API](/MPMc-Git/McGitNotes/tree/main/random-code/sfdc-rest-tool.md) :: ...but, why?<br />
 [SFDC SOQL](/MPMc-Git/McGitNotes/tree/main/random-code/sfdc-soql.md) :: Not everything can be Reported<br />
+[SFDC Apex Cheatsheet](/MPMc-Git/McGitNotes/tree/main/random-code/Apex%20Cheatsheet.pdf) :: I like cheat sheets<br />
 [Smartsheet](/MPMc-Git/McGitNotes/tree/main/random-code/smartsheet.md) :: <br />
 [SQL](/MPMc-Git/McGitNotes/tree/main/random-code/sql-ish.md) :: I have to hide the most complex scripts... NDAs?<br />
 [URLs](/MPMc-Git/McGitNotes/tree/main/random-code/earls.md) :: My name is...
