@@ -1,4 +1,3 @@
-###### You'll wanna right-click and open in new tab
 [Excel](/MPMc-Git/McGitNotes/tree/main/random-code/excel-lent.md) :: Probably some Google Sheets, too. Not sure it'll work in Calc or Numbers<br />
 [From LinkedIn](/MPMc-Git/McGitNotes/tree/main/random-code/from-linkedin.md) :: Some stuff I saved from LinkedIn but may not have shared.<br />
 [GitHub](/MPMc-Git/McGitNotes/tree/main/random-code/github.md) :: Oddly, this is where you are<br />
