@@ -4,7 +4,7 @@
 - <picture><!-- light --><source srcset="images/github-mark-light.png" width="15" height="15" media="(prefers-color-scheme: light)"><!-- dark --><source srcset="images/github-mark-dark.png" width="15" height="15" media="(prefers-color-scheme: dark)"><!-- no  preference: --><img src="images/github-mark.png" width="15" height="15"></picture> [GitHub Markdown Emojis](https://gist.github.com/rxaviers/7360908)
 
 ## GitHub Stars 
-- <picture><!-- light --><source srcset="images/github-mark.png" width="15" height="15" media="(prefers-color-scheme: light)"><!-- dark --><source srcset="images/github-mark-white.png" width="15" height="15" media="(prefers-color-scheme: dark)"><!-- no  preference: --><img src="images/github-mark.png" width="15" height="15"></picture> [GitHub Userscripts](https://github.com/Mottie/GitHub-userscripts)
+- <picture><!-- light --><source srcset="images/github-mark-light.png" width="15" height="15" media="(prefers-color-scheme: light)"><!-- dark --><source srcset="images/github-mark-dark.png" width="15" height="15" media="(prefers-color-scheme: dark)"><!-- no  preference: --><img src="images/github-mark.png" width="15" height="15"></picture> [GitHub Userscripts](https://github.com/Mottie/GitHub-userscripts)
 - 🐧[OneDrive for Linux Client](https://github.com/abraunegg/onedrive)
 - 🐧[OneDrive for Linux GUI](https://github.com/bpozdena/OneDriveGUI)
 
