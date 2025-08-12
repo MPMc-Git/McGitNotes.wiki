@@ -12,4 +12,3 @@
 - 📜 [W3 HTML5 Character Reference Chart](https://html.spec.whatwg.org/multipage/named-characters.html)
     - Precede the Name with a &
     - Static and will not be updated
-
