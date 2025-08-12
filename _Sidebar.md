@@ -15,10 +15,10 @@
 
 <picture>
 <!-- User prefers light mode: -->
-<source srcset="images/github-mark-white.png" width="15" height="15" media="(prefers-color-scheme: light)">
+<source srcset="images/github-mark.png" width="15" height="15" media="(prefers-color-scheme: light)">
 
 <!-- User prefers dark mode: -->
-<source srcset="images/github-mark.png" width="15" height="15" media="(prefers-color-scheme: dark)">
+<source srcset="images/github-mark-white.png" width="15" height="15" media="(prefers-color-scheme: dark)">
 
 <!-- User has no color preference: -->
 <img src="images/github-mark-white.png" width="15" height="15">
