@@ -4,7 +4,7 @@
 
 ## Query Languages
 [Jira](/MPMc-Git/McGitNotes/tree/main/random-code/jira.md) :: Y'know, cuz it's flexible... agile. Waterfall?<br/>
-[SQL](/MPMc-Git/McGitNotes/tree/main/random-code/sql-ish.md) :: I have to hide the most complex scripts... NDAs probably<br/>
+[SQL](/MPMc-Git/McGitNotes/tree/main/random-code/sql-ish.md) :: Some of these scripts are old, but still useful!<br/>
 
 ## Developmental
 [GitHub](/MPMc-Git/McGitNotes/tree/main/random-code/github.md) :: Oddly, this is where you are<br/>
