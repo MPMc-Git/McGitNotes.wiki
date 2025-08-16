@@ -18,6 +18,7 @@
 [SFDC REST/Tooling API](/MPMc-Git/McGitNotes/tree/main/random-code/sfdc-rest-tool.md) :: ...[but, why](https://media1.tenor.com/m/jGgmfDOxmuMAAAAd/ryan-reynolds-but-why.gif)?<br/>
 [SFDC SOQL](/MPMc-Git/McGitNotes/tree/main/random-code/sfdc-soql.md) :: Not everything can be Reported<br/>
 [SFDC Apex](/MPMc-Git/McGitNotes/tree/main/random-code/apex.md) :: Probably quick and dirty scripts<br/>
+[SFDC Validation Rules](/MPMc-Git/McGitNotes/tree/main/random-code/sfdc-val-rulz.md) :: Honestly, these will likely require more specificity given your environment, but they're a start.<br/>
 
 ## Random Info
 [From LinkedIn](/MPMc-Git/McGitNotes/tree/main/random-code/from-linkedin.md) :: Some stuff I saved from LinkedIn but may not have shared.<br/>
