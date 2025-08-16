@@ -11,9 +11,3 @@
 - 🐧[OneDrive for Linux Client](https://github.com/abraunegg/onedrive)
 - 🐧[OneDrive for Linux GUI](https://github.com/bpozdena/OneDriveGUI)
 
-## Other
-- 📜 [W3 HTML5 Character Reference Chart](https://html.spec.whatwg.org/multipage/named-characters.html)
-    - Precede the Name with a &
-    - Static and will not be updated
-- 📜 [Rex Egg](https://www.rexegg.com/regex-quickstart.php)
-    - The world's most tyrannosaurical regex tutorial
