@@ -15,4 +15,5 @@
 - 📜 [W3 HTML5 Character Reference Chart](https://html.spec.whatwg.org/multipage/named-characters.html)
     - Precede the Name with a &
     - Static and will not be updated
-- 📜 [Rex Egg - the world's most tyrannosaurical regex tutorial](https://www.rexegg.com/regex-quickstart.php)
+- 📜 [Rex Egg](https://www.rexegg.com/regex-quickstart.php)
+    - The world's most tyrannosaurical regex tutorial
