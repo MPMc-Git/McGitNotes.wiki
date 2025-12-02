@@ -14,7 +14,7 @@
 [Minecraft](/MPMc-Git/McGitNotes/tree/main/random-code/minecraft.md) :: I hate looking things up all the time, so I'm putting it here<br/>
 [Powershell](/MPMc-Git/McGitNotes/tree/main/random-code/powershell.md) :: These can come in handy<br/>
 [Regex](/MPMc-Git/McGitNotes/tree/main/random-code/regex.md) :: Nothing regular about these expressions<br/>
-[Via](/MPMc-Git/McGitNotes/random-code/via.md) :: Via-friendly keyboards
+[Via](/MPMc-Git/McGitNotes/tree/main/random-code/via.md) :: Via-friendly keyboards
 
 ## Salesforce
 [SFDC Formulae](/MPMc-Git/McGitNotes/tree/main/random-code/sfdc-formulae.md) :: Formula fields are fun, but can have limitations<br/>
